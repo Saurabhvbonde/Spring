@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd">
+        
+        <bean id="propertyConfigurer" class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
+        <property name="location">
+        <value> classpath:Untitled.properties</value>
+        </property>
+        </bean>
+        
+     <bean id="M" class="Storage.MainStorageImpl">
+     	 <!--<constructor-arg value="4gb" type="String"></constructor-arg>-->
+     	<property name="capacity" value="${ms.capacity}"></property> 
+      </bean>
+      
+     <bean id="S" class="Storage.Secondary">
+     <property name="type" value="${ms.type}"></property> 
+     <property name="speed" value="${ms.speed}"></property>
+     <property name="s_capacity" value="${ms.s_capacity}"></property> 
+     </bean>
+     <!--  	<constructor-arg value="DDR4" type="String"></constructor-arg>-->
+      <!--	<constructor-arg value="90Mbps" type="String"></constructor-arg>-->
+      <!--	<constructor-arg value="8gb" type="String"></constructor-arg>-->
+     
+      
+       
+     <bean id="DD" class="Device.DeviceDetails"> 
+     
+      <property name="mpl" ref="M"></property>  
+      <property name="sd" ref="S"></property>
+      
+     <!-- 	<constructor-arg ref="M"></constructor-arg>-->
+     <!-- 	<constructor-arg ref="S"></constructor-arg>-->
+      
+     </bean>	 
+     </beans> 
+       
+        

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:context="http://www.springframework.org/schema/context"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/context
+        https://www.springframework.org/schema/context/spring-context.xsd">
+        
+        <bean id="abs" class="Services.AuthorBookServicesImpl">
+        <property name="ab" ref="abd"></property>
+        </bean>
+        
+        <bean id="abd" class="DBOperation.AuthorBookImpl">
+        <property name="sf" ref="sessionFactory"></property>
+        </bean>
+        
+        <bean id="sessionFactory"
+        class="org.springframework.orm.hibernate5.LocalSessionFactoryBean">
+        <property name="dataSource" ref="dataSource"></property>
+        <property name="packagesToScan">
+        <array>
+        <value>POJOClassAuthor</value>
+        <value>POJOClassBook</value>
+        </array>
+        </property>
+        
+        <property name="hibernateProperties">
+        <props>
+        <prop key="hibernate.dialect">org.hibernate.dialect.OracleDialect</prop>
+        <prop key="hibernate.show_sql">false</prop>
+        <prop key="hibernate.format_sql">false</prop>
+        </props>
+        </property>
+        </bean>
+       <bean id="dataSource" class="org.springframework.jdbc.datasource.DriverManagerDataSource">
+       <constructor-arg name="url" value="jdbc:oracle:thin:@localhost:1521:xe"></constructor-arg>
+    	 <constructor-arg name="username" value="saurabhbonde"></constructor-arg>
+    	 <constructor-arg name="password" value="7709798256"></constructor-arg>
+       </bean>
+       
+       
+     </beans> 
+       
+        

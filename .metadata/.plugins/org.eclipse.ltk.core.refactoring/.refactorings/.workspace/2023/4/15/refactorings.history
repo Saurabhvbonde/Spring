@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Delete resource &apos;shape_area_CTS&apos;" deleteContents="false" description="Delete resource &apos;shape_area_CTS&apos;" element1="/shape_area_CTS" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1681377925697"/>
+</session>

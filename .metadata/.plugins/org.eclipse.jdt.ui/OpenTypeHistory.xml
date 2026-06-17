@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<typeInfoHistroy>
+    <typeInfo handle="=DemoSpring/src&lt;{Test.java[Test" modifiers="513" timestamp="1681378572229"/>
+    <typeInfo handle="=AreaCST/src&lt;{Shape.java[Shape" modifiers="513" timestamp="1681443164008"/>
+    <typeInfo handle="=Dependency Injection DI/C:\/Users\/saura\/Downloads\/spring-5.3.9-dist\/spring-framework-5.3.9\/libs\/spring-context-support-5.3.9.jar&lt;org.springframework.mail(MailMessage.class[MailMessage" modifiers="1537" timestamp="1681377110276"/>
+    <typeInfo handle="=Dependency Injection DI/src&lt;Storage{MainStorage.java[MainStorage" modifiers="513" timestamp="1681893863536"/>
+    <typeInfo handle="=Dependency Injection DI/src&lt;Device{DeviceDetailsInterface.java[DeviceDetailsInterface" modifiers="513" timestamp="1681463489115"/>
+    <typeInfo handle="=Dependency Injection DI/src&lt;Storage{SecondaryStorage.java[SecondaryStorage" modifiers="513" timestamp="1681464459530"/>
+    <typeInfo handle="=Engine_Vehicle/src&lt;Engine{EngineInterface.java[EngineInterface" modifiers="513" timestamp="1681465740701"/>
+    <typeInfo handle="=Engine_Vehicle/src&lt;Vehicle{VehicleIner.java[VehicleIner" modifiers="513" timestamp="1681466069829"/>
+    <typeInfo handle="=constructor and  ExternalProperty DI/src&lt;Dept{DepartmentInterface.java[DepartmentInterface" modifiers="513" timestamp="1681897764505"/>
+    <typeInfo handle="=constructor and  ExternalProperty DI/src&lt;Dept{DeptDetails.java[DeptDetails" modifiers="513" timestamp="1681898291944"/>
+    <typeInfo handle="=Autowire/src&lt;Camera{CameraInterface.java[CameraInterface" modifiers="513" timestamp="1681980465824"/>
+    <typeInfo handle="=Autowire/src&lt;Processor{ProcessorInterface.java[ProcessorInterface" modifiers="513" timestamp="1681980915141"/>
+    <typeInfo handle="=Autowire/C:\/Users\/saura\/.p2\/pool\/plugins\/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_17.0.5.v20221102-0933\/jre\/lib\/jrt-fs.jar`java.base=/javadoc_location=/https:\/\/docs.oracle.com\/en\/java\/javase\/17\/docs\/api\/=/=/module=/true=/&lt;java.util.concurrent(Flow$Processor.class[Processor" modifiers="1545" timestamp="1667361988000"/>
+    <typeInfo handle="=Autowire/src&lt;Mobile{MobileInterface.java[MobileInterface" modifiers="513" timestamp="1681981240513"/>
+    <typeInfo handle="=Person JDBC/src&lt;DBOperation{DBOperationInterface.java[DBOperationInterface" modifiers="513" timestamp="1682328119289"/>
+    <typeInfo handle="=Person JDBC/C:\/Users\/saura\/Downloads\/spring-5.3.9-dist\/spring-framework-5.3.9\/libs\/spring-core-5.3.9.jar&lt;org.springframework.core.io.buffer(DataBuffer.class[DataBuffer" modifiers="1537" timestamp="1681377110402"/>
+    <typeInfo handle="=Person JDBC/src&lt;PersonOperation{PersonOperationInterface.java[PersonOperationInterface" modifiers="513" timestamp="1682331635183"/>
+    <typeInfo handle="=Person JDBC/C:\/Users\/saura\/Downloads\/spring-5.3.9-dist\/spring-framework-5.3.9\/libs\/spring-orm-5.3.9.jar&lt;org.springframework.orm.jpa.persistenceunit(PersistenceUnitPostProcessor.class[PersistenceUnitPostProcessor" modifiers="1537" timestamp="1681377111687"/>
+    <typeInfo handle="=Person ORM/src&lt;DBOperation{PersonDInterface.java[PersonDInterface" modifiers="513" timestamp="1682478340879"/>
+    <typeInfo handle="=Person ORM/src&lt;Services{PersonServices.java[PersonServices" modifiers="513" timestamp="1682478641909"/>
+    <typeInfo handle="=Aurhor-Book ORM/src&lt;DBOperation{AuthorBookInterface.java[AuthorBookInterface" modifiers="513" timestamp="1682561685270"/>
+    <typeInfo handle="=Aurhor-Book ORM/src&lt;Services{AuthorBookServices.java[AuthorBookServices" modifiers="513" timestamp="1682507318081"/>
+</typeInfoHistroy>

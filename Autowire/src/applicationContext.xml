@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd">
+        
+       <!--  using ByName 
+     <bean id="c" class="Camera.CameraImpl">
+     	<property name="FCamera" value="32p"></property>
+     	<property name="RCamera" value="64p"></property>
+     </bean>
+      <bean id="p" class="Processor.ProcessorImpl">
+      	<property name="PType" value="micro"></property>
+      	<property name="PSpeed" value="64km"></property>
+      </bean>
+      <bean id="M" class="Mobile.MobileImpl" autowire="byName">
+      	</bean> --> 
+      	
+      	
+      	<!--  using ByType 
+     <bean id="cm" class="Camera.CameraImpl">
+     	<property name="FCamera" value="32p"></property>
+     	<property name="RCamera" value="64p"></property>
+     </bean>
+      <bean id="pm" class="Processor.ProcessorImpl">
+      	<property name="PType" value="micro"></property>
+      	<property name="PSpeed" value="64km"></property>
+      </bean>
+      <bean id="M" class="Mobile.MobileImpl" autowire="constructor">
+      		<constructor-arg value="Vivo" type="String"></constructor-arg>
+      	</bean>--> 
+      	
+      	
+      	<!--  using Constructor-->  
+     <bean id="cm" class="Camera.CameraImpl">
+     	<property name="FCamera" value="32p"></property>
+     	<property name="RCamera" value="64p"></property>
+     </bean>
+      <bean id="pm" class="Processor.ProcessorImpl">
+      	<property name="PType" value="micro"></property>
+      	<property name="PSpeed" value="64km"></property>
+      </bean>
+      <bean id="M" class="Mobile.MobileImpl" autowire="constructor">
+      		<constructor-arg value="Vivo" type="String"></constructor-arg>
+      	</bean>
+      	
+     
+     </beans> 
+       
+        

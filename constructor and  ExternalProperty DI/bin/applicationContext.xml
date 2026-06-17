@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.springframework.org/schema/beans
+        https://www.springframework.org/schema/beans/spring-beans.xsd">
+        
+        <bean id="propertyConfigurer" class="org.springframework.beans.factory.config.PropertyPlaceholderConfigurer">
+        <property name="location">
+        <value> classpath:Untitled.properties</value>
+        </property>
+        </bean>
+        
+     <bean id="D" class="Dept.DepartmentImpl">
+     	 <constructor-arg value="Comp" type="String"></constructor-arg>
+     	 <constructor-arg value="1234" type="String"></constructor-arg>
+     	 <constructor-arg value="Pune" type="String"></constructor-arg>
+      </bean>
+      
+     <bean id="E" class="Dept.Employee">
+     <property name="empno" value="${ms.empno}"></property> 
+     <property name="ename" value="${ms.ename}"></property>
+     <property name="sal" value="${ms.sal}"></property> 
+     <property name="de" ref="D"></property> 
+     </bean>
+     <!--  	<constructor-arg value="DDR4" type="String"></constructor-arg>-->
+      <!--	<constructor-arg value="90Mbps" type="String"></constructor-arg>-->
+      <!--	<constructor-arg value="8gb" type="String"></constructor-arg>-->
+     <!-- 	<constructor-arg ref="M"></constructor-arg>-->
+     <!-- 	<constructor-arg ref="S"></constructor-arg>-->
+      
+      
+     </beans> 
+       
+        
